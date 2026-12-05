@@ -1,4 +1,4 @@
-const USE_SAMPLE = true; // set to false for live data
+const USE_SAMPLE = false; // set to false for live data
 const ALERTS_URL = USE_SAMPLE
   ? "data/sample-alerts.json"
   : "https://api.weather.gov/alerts/active?event=Tornado%20Warning";
