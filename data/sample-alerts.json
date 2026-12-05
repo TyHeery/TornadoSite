@@ -1,0 +1,744 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.323d1340fefb0638a6aee33fcea62b4de5953ca8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.91,
+                            32.35
+                        ],
+                        [
+                            -84.93,
+                            32.44
+                        ],
+                        [
+                            -84.76,
+                            32.52
+                        ],
+                        [
+                            -84.7,
+                            32.48
+                        ],
+                        [
+                            -84.68,
+                            32.4
+                        ],
+                        [
+                            -84.91,
+                            32.35
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.323d1340fefb0638a6aee33fcea62b4de5953ca8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.323d1340fefb0638a6aee33fcea62b4de5953ca8.001.1",
+                "areaDesc": "Chattahoochee, GA; Muscogee, GA",
+                "geocode": {
+                    "SAME": [
+                        "013053",
+                        "013215"
+                    ],
+                    "UGC": [
+                        "GAC053",
+                        "GAC215"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC053",
+                    "https://api.weather.gov/zones/county/GAC215"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.320d8d02c342fe0b32a5fc4ab05400d4dc7e0b39.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.320d8d02c342fe0b32a5fc4ab05400d4dc7e0b39.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-04T17:58:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-04T18:13:00-05:00",
+                "effective": "2026-12-04T18:13:00-05:00",
+                "onset": "2026-12-04T18:13:00-05:00",
+                "expires": "2026-12-04T18:29:02-05:00",
+                "ends": "2026-12-04T18:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Cancel",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Observed",
+                "urgency": "Past",
+                "event": "Tornado Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "The Tornado Warning has been cancelled.",
+                "description": "The Tornado Warning has been cancelled and is no longer in effect.",
+                "instruction": null,
+                "response": "AllClear",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS52 KFFC 042313"
+                    ],
+                    "NWSheadline": [
+                        "TORNADO WARNING IS CANCELLED FOR CENTRAL CHATTAHOOCHEE AND SOUTHEASTERN MUSCOGEE COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-12-04T22:58:00-00:00...storm...241DEG...18KT...32.39,-84.89"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CAN.KFFC.TO.W.0034.000000T0000Z-261204T2330Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-04T18:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "TOW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c000d51c7935287c64c1d922868e045e1f08b0b7.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.98,
+                            32.36
+                        ],
+                        [
+                            -84.99,
+                            32.37
+                        ],
+                        [
+                            -84.97,
+                            32.38
+                        ],
+                        [
+                            -84.99,
+                            32.38
+                        ],
+                        [
+                            -84.99,
+                            32.39
+                        ],
+                        [
+                            -84.97,
+                            32.39
+                        ],
+                        [
+                            -84.98,
+                            32.4
+                        ],
+                        [
+                            -84.98,
+                            32.41
+                        ],
+                        [
+                            -84.96,
+                            32.42
+                        ],
+                        [
+                            -84.97,
+                            32.44
+                        ],
+                        [
+                            -84.87,
+                            32.49
+                        ],
+                        [
+                            -84.8,
+                            32.37
+                        ],
+                        [
+                            -84.98,
+                            32.32
+                        ],
+                        [
+                            -84.99,
+                            32.35
+                        ],
+                        [
+                            -84.98,
+                            32.36
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c000d51c7935287c64c1d922868e045e1f08b0b7.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c000d51c7935287c64c1d922868e045e1f08b0b7.001.1",
+                "areaDesc": "Chattahoochee, GA; Muscogee, GA",
+                "geocode": {
+                    "SAME": [
+                        "013053",
+                        "013215"
+                    ],
+                    "UGC": [
+                        "GAC053",
+                        "GAC215"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC053",
+                    "https://api.weather.gov/zones/county/GAC215"
+                ],
+                "references": [],
+                "sent": "2026-12-04T18:00:00-05:00",
+                "effective": "2026-12-04T18:00:00-05:00",
+                "onset": "2026-12-04T18:00:00-05:00",
+                "expires": "2026-12-04T18:10:00-05:00",
+                "ends": "2026-12-04T18:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Extreme",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Tornado Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Tornado Warning issued December 4 at 6:00PM EST until December 4 at 6:00PM EST by NWS Peachtree City GA",
+                "description": "The storm which prompted the warning has moved out of the area.\nTherefore, the warning has been allowed to expire.",
+                "instruction": null,
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS52 KFFC 042300"
+                    ],
+                    "NWSheadline": [
+                        "TORNADO WARNING HAS EXPIRED FOR WEST CENTRAL CHATTAHOOCHEE AND SOUTH CENTRAL MUSCOGEE COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-12-04T22:46:00-00:00...storm...241DEG...18KT...32.38,-84.95"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXP.KFFC.TO.W.0033.000000T0000Z-261204T2300Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-04T18:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.54de9d6a50f2656de38bf580def42eee267dc66a.001.1,2026-12-04T17:29:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.273e0ded0a66c0d9521683b7418221982055befb.001.1,2026-12-04T17:46:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "TOW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.320d8d02c342fe0b32a5fc4ab05400d4dc7e0b39.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.91,
+                            32.35
+                        ],
+                        [
+                            -84.93,
+                            32.44
+                        ],
+                        [
+                            -84.76,
+                            32.52
+                        ],
+                        [
+                            -84.7,
+                            32.48
+                        ],
+                        [
+                            -84.68,
+                            32.4
+                        ],
+                        [
+                            -84.91,
+                            32.35
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.320d8d02c342fe0b32a5fc4ab05400d4dc7e0b39.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.320d8d02c342fe0b32a5fc4ab05400d4dc7e0b39.001.1",
+                "areaDesc": "Chattahoochee, GA; Muscogee, GA",
+                "geocode": {
+                    "SAME": [
+                        "013053",
+                        "013215"
+                    ],
+                    "UGC": [
+                        "GAC053",
+                        "GAC215"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC053",
+                    "https://api.weather.gov/zones/county/GAC215"
+                ],
+                "references": [],
+                "sent": "2026-12-04T17:58:00-05:00",
+                "effective": "2026-12-04T17:58:00-05:00",
+                "onset": "2026-12-04T17:58:00-05:00",
+                "expires": "2026-12-04T18:30:00-05:00",
+                "ends": "2026-12-04T18:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Extreme",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Tornado Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Tornado Warning issued December 4 at 5:58PM EST until December 4 at 6:30PM EST by NWS Peachtree City GA",
+                "description": "TORFFC\n\nThe National Weather Service in Peachtree City has issued a\n\n* Tornado Warning for...\nCentral Chattahoochee County in west central Georgia...\nSoutheastern Muscogee County in west central Georgia...\n\n* Until 630 PM EST.\n\n* At 558 PM EST, a severe thunderstorm capable of producing a tornado\nwas located 6 miles northeast of Fort Benning/Lawson Army Air Fld,\nor 8 miles southeast of Columbus, moving northeast at 20 mph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\n* Locations impacted include...\nNorth Fort Benning, Eelbeck/West Fort Benning and Sand Hill.",
+                "instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.\n\nIf you see wind damage...hail or flooding...wait until the storm has\npassed...and then call the National Weather Service toll free at 1 8\n6 6 7 6 3 4 4 6 6 or tweet us your report at NWSATLANTA.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "TORFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WFUS52 KFFC 042258"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-12-04T22:58:00-00:00...storm...241DEG...18KT...32.39,-84.89"
+                    ],
+                    "maxHailSize": [
+                        "0.00"
+                    ],
+                    "tornadoDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KFFC.TO.W.0034.261204T2258Z-261204T2330Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-04T18:30:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: TORNADO WARNING in this area til 6:30 PM EST. Take shelter now. Check media."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: TORNADO WARNING in this area until 6:30 PM EST. Take shelter now in a basement or an interior room on the lowest floor of a sturdy building. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Check media."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "TOR"
+                    ],
+                    "NationalWeatherService": [
+                        "TOW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.323d1340fefb0638a6aee33fcea62b4de5953ca8.001.1",
+                "replacedAt": "2026-12-04T18:13:00-05:00"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b6d2e25f059ab6f8e47b78479763cfb38aade8b.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.17,
+                            31.71
+                        ],
+                        [
+                            -85.18,
+                            31.75
+                        ],
+                        [
+                            -85.16,
+                            31.77
+                        ],
+                        [
+                            -85.14,
+                            31.77
+                        ],
+                        [
+                            -85.13,
+                            31.76
+                        ],
+                        [
+                            -85.13,
+                            31.77
+                        ],
+                        [
+                            -85.14,
+                            31.78
+                        ],
+                        [
+                            -85.13,
+                            31.8
+                        ],
+                        [
+                            -85.13,
+                            31.83
+                        ],
+                        [
+                            -85.14,
+                            31.83
+                        ],
+                        [
+                            -84.97,
+                            31.92
+                        ],
+                        [
+                            -84.88,
+                            31.72
+                        ],
+                        [
+                            -85.17,
+                            31.71
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b6d2e25f059ab6f8e47b78479763cfb38aade8b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9b6d2e25f059ab6f8e47b78479763cfb38aade8b.001.1",
+                "areaDesc": "Henry, AL; Clay, GA; Quitman, GA; Randolph, GA",
+                "geocode": {
+                    "SAME": [
+                        "001067",
+                        "013061",
+                        "013239",
+                        "013243"
+                    ],
+                    "UGC": [
+                        "ALC067",
+                        "GAC061",
+                        "GAC239",
+                        "GAC243"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC067",
+                    "https://api.weather.gov/zones/county/GAC061",
+                    "https://api.weather.gov/zones/county/GAC239",
+                    "https://api.weather.gov/zones/county/GAC243"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18a8c0608adae7d0e5230036caa1207aea95e4ba.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.18a8c0608adae7d0e5230036caa1207aea95e4ba.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-04T17:29:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-04T17:48:00-05:00",
+                "effective": "2026-12-04T17:48:00-05:00",
+                "onset": "2026-12-04T17:48:00-05:00",
+                "expires": "2026-12-04T18:03:37-05:00",
+                "ends": "2026-12-04T18:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Cancel",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Observed",
+                "urgency": "Past",
+                "event": "Tornado Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "The Tornado Warning has been cancelled.",
+                "description": "The Tornado Warning has been cancelled and is no longer in effect.",
+                "instruction": null,
+                "response": "AllClear",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS52 KTAE 042248"
+                    ],
+                    "NWSheadline": [
+                        "TORNADO WARNING IS CANCELLED FOR NORTH CENTRAL HENRY, NORTHWESTERN CLAY, SOUTHERN QUITMAN AND WEST CENTRAL RANDOLPH COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-12-04T22:29:00-00:00...storm...253DEG...8KT...31.77,-85.14"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CAN.KTAE.TO.W.0060.000000T0000Z-261204T2315Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-04T18:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "TOW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.273e0ded0a66c0d9521683b7418221982055befb.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.98,
+                            32.36
+                        ],
+                        [
+                            -84.99,
+                            32.37
+                        ],
+                        [
+                            -84.97,
+                            32.38
+                        ],
+                        [
+                            -84.99,
+                            32.38
+                        ],
+                        [
+                            -84.99,
+                            32.39
+                        ],
+                        [
+                            -84.97,
+                            32.39
+                        ],
+                        [
+                            -84.98,
+                            32.4
+                        ],
+                        [
+                            -84.98,
+                            32.41
+                        ],
+                        [
+                            -84.96,
+                            32.42
+                        ],
+                        [
+                            -84.97,
+                            32.44
+                        ],
+                        [
+                            -84.87,
+                            32.49
+                        ],
+                        [
+                            -84.8,
+                            32.37
+                        ],
+                        [
+                            -84.98,
+                            32.32
+                        ],
+                        [
+                            -84.99,
+                            32.35
+                        ],
+                        [
+                            -84.98,
+                            32.36
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.273e0ded0a66c0d9521683b7418221982055befb.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.273e0ded0a66c0d9521683b7418221982055befb.001.1",
+                "areaDesc": "Chattahoochee, GA; Muscogee, GA",
+                "geocode": {
+                    "SAME": [
+                        "013053",
+                        "013215"
+                    ],
+                    "UGC": [
+                        "GAC053",
+                        "GAC215"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC053",
+                    "https://api.weather.gov/zones/county/GAC215"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54de9d6a50f2656de38bf580def42eee267dc66a.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.54de9d6a50f2656de38bf580def42eee267dc66a.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-04T17:29:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-04T17:46:00-05:00",
+                "effective": "2026-12-04T17:46:00-05:00",
+                "onset": "2026-12-04T17:46:00-05:00",
+                "expires": "2026-12-04T18:00:00-05:00",
+                "ends": "2026-12-04T18:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Extreme",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Tornado Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Tornado Warning issued December 4 at 5:46PM EST until December 4 at 6:00PM EST by NWS Peachtree City GA",
+                "description": "At 546 PM EST, a severe thunderstorm capable of producing a tornado\nwas located over Fort Benning/Lawson Army Air Fld, or 6 miles south\nof Columbus, moving northeast at 20 mph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\nLocations impacted include...\nFort Benning/Lawson Army Air Fld, Sand Hill, Benning Hills, Custer\nRoad Terrace, Battle Park, Benning Park, Saint Marys Hills, Carter\nAcres and Vista Terrace.",
+                "instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.\n\nIf you see wind damage...hail or flooding...wait until the storm has\npassed...and then call the National Weather Service toll free at 1 8\n6 6 7 6 3 4 4 6 6 or tweet us your report at NWSATLANTA.",
+                "response": "Shelter",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SVSFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS52 KFFC 042246"
+                    ],
+                    "NWSheadline": [
+                        "TORNADO WARNING REMAINS IN EFFECT UNTIL 6 PM EST FOR WEST CENTRAL CHATTAHOOCHEE AND SOUTH CENTRAL MUSCOGEE COUNTIES"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-12-04T22:29:00-00:00...storm...241DEG...18KT...32.33,-85.04"
+                    ],
+                    "maxHailSize": [
+                        "0.00"
+                    ],
+                    "tornadoDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KFFC.TO.W.0033.000000T0000Z-261204T2300Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-04T18:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SVS"
+                    ],
+                    "NationalWeatherService": [
+                        "TOW"
+                    ]
+                },
+                "replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c000d51c7935287c64c1d922868e045e1f08b0b7.001.1",
+                "replacedAt": "2026-12-04T18:00:00-05:00"
+            }
+        }
+    ],
+    "title": "Tornado Warning events",
+    "updated": "2026-12-04T23:14:12+00:00",
+    "pagination": {
+        "next": "https://api.weather.gov/alerts?event%5B0%5D=Tornado%20Warning&limit=5&cursor=eyJ0IjoxNzk2NDI0MzYwLCJpIjoidXJuOm9pZDoyLjQ5LjAuMS44NDAuMC4yNzNlMGRlZDBhNjZjMGQ5NTIxNjgzYjc0MTgyMjE5ODIwNTViZWZiLjAwMS4xIn0%3D"
+    }
+}
