@@ -39,7 +39,6 @@ function makeCard(alert, data) {
   for (const station of stations) {
     card.append(makeLink(station.name, station.live));
   }
-  if (stations.length === 0) {
     for (const area of p.areaDesc.split(";")) {
       const [county, state = ""] = area.split(",").map(part => part.trim());
       const query = encodeURIComponent(`${county} County ${state} local news station live`);
@@ -48,7 +47,7 @@ function makeCard(alert, data) {
         `https://www.youtube.com/results?search_query=${query}`
       ));
     }
-  }
+  
   return card;
 }
 
