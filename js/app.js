@@ -32,6 +32,22 @@ function makeCard(alert, data) {
   until.textContent = `Until ${new Date(p.ends || p.expires).toLocaleString()}`;
   card.append(title, until);
 
+  const detection = p.parameters?.tornadoDetection?.[0];
+const threat = p.parameters?.tornadoDamageThreat?.[0];
+
+const labels = [];
+if (threat === "CATASTROPHIC") labels.push("TORNADO EMERGENCY");
+else if (threat === "CONSIDERABLE") labels.push("PDS");
+if (detection === "OBSERVED") labels.push("CONFIRMED");
+else if (detection === "RADAR INDICATED") labels.push("RADAR INDICATED");
+
+for (const text of labels) {
+  const badge = document.createElement("strong");
+  badge.className = "badge";
+  badge.textContent = text;
+  title.after(badge);
+}
+
   // Set removes stations that cover more than one county in the warning
   const ids = new Set((p.geocode?.SAME ?? []).flatMap(code => data.counties[code] ?? []));
   const stations = [...ids].map(id => data.stations[id]).filter(Boolean);
